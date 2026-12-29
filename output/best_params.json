@@ -1,0 +1,13 @@
+{
+  "best_trial": 13,
+  "best_val_loss": 0.00015583650820190088,
+  "best_params": {
+    "hidden_size": 64,
+    "num_layers": 2,
+    "batch_size": 32,
+    "learning_rate": 0.009613232522461353,
+    "dropout_rate": 9.384348120067276e-05,
+    "optimizer": "Adam"
+  },
+  "timestamp": "2026-03-31T15:45:56"
+}

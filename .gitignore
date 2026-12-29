@@ -1,0 +1,20 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Notebook and editor scratch
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Training scratch and cluster logs
+*.db
+logs/
+*.out
+*.err
+
+# Local working notes, kept on disk and left off the public repo
+Discussion Area/

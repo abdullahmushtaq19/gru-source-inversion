@@ -1,0 +1,2 @@
+Model,Training_time_s,Inf_max_ms,Inf_min_ms,Inf_mean_ms,Batch_size
+Optuna-GRU,3600,0.4002,0.4002,0.4002,32

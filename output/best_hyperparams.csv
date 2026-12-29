@@ -1,0 +1,8 @@
+Hyperparameter,Best_value
+Hidden_size,64
+Num_layers,2
+Batch_size,32
+Learning_rate,9.613e-03
+Dropout_rate,0.00009
+Optimizer,Adam
+Validation_loss,0.0001558
